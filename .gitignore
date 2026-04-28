@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+build/
+dist/
+.DS_Store
+.vscode/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+crisis-backend/node_modules/
+crisis-backend/.env
+crisis-frontend/node_modules/
+crisis-frontend/.env
+crisis-frontend/build/
